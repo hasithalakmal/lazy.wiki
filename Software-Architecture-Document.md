@@ -1,2 +1,2 @@
 # High-Level Components
-![](https://www.facebook.com/photo.php?fbid=10219533957887063&set=p.10219533957887063&type=3&theater)
+[Component Diagram](https://drive.google.com/file/d/1X2UnNtWEEk8ye-42lx5aHuZurSrT-6Qe/view?usp=sharing)
